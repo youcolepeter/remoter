@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Python - runtime data (do not ship real DB/logs)
+server/*.db
+server/*.db-journal
+server/*.db-wal
+server/*.db-shm
+server/data/
+server/*.log
+
+# .NET / WPF
+**/bin/
+**/obj/
+**/publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+packages/
+*.nupkg
+*.snupkg
+*.exe.config
+*.runtimeconfig.dev.json
+
+# Node (if future web UI)
+node_modules/
+dist/
+.vite/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS
+*.log
+*.tmp
+*.bak
+
+# Test artifacts
+test-reports/
+*.coverage
+.coverage
+htmlcov/
