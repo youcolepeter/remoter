@@ -28,7 +28,7 @@ Remoter 的核心设计只有一句话：**服务端不中继媒体**。它只�
 **克隆仓库：**
 
 ```bash
-git clone https://github.com/your-org/remoter.git
+git clone https://github.com/youcolepeter/remoter.git
 cd remoter
 ```
 
